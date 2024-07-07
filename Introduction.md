@@ -1,0 +1,1 @@
+Dashboards are proven and effective ways to portray our data. AWS has also got a product that can provide a dashboard from the data hosted in its S3 bucket. I followed [Lucy Wang](https://www.linkedin.com/in/lucywang-/) (@techwithlucy is her youtube channel) to learn about this fantastic service from AWS.
